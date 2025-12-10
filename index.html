@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <!-- Start Screen -->
+    <div class="screen" id="start-screen">
+        <h1>Interactive Quiz</h1>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div class="screen" id="quiz-screen" style="display: none;">
+        <div class="quiz-card">
+            <div id="question">Question text</div>
+            <div class="options">
+                <!-- Options will be generated dynamically -->
+            </div>
+            <button id="next-btn" disabled>Next</button>
+        </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div class="screen" id="result-screen" style="display: none;">
+        <h2>Your Score</h2>
+        <p id="score-text"></p>
+        <button id="restart-btn">Restart Quiz</button>
+    </div>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
